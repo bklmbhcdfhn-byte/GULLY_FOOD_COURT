@@ -1,7 +1,7 @@
 
 const restaurantConfig = {
   name: "Gully Food Court",
-  whatsappNumber: "917569942791",
+  whatsappNumber: "916305048852",
   currency: "₹"
 };
 
